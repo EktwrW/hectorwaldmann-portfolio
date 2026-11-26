@@ -43,11 +43,15 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Hector Waldman — Senior Flutter Architect & Full-Stack Engineer",
+    default: "Hector Waldman — Senior AI Product Engineer & Flutter Architect",
     template: "%s · Hector Waldman",
   },
   keywords: [
     "Hector Waldman",
+    "AI product engineer",
+    "senior AI product engineer",
+    "LLM features",
+    "AI integration",
     "Flutter architect",
     "Flutter developer",
     "senior Flutter engineer",

@@ -22,10 +22,17 @@ export function personGraph(locale: Locale) {
         alternateName: ["Hector Waldmann", "Héctor Waldman", "Héctor Waldmann"],
         url: SITE_URL,
         image: `${SITE_URL}/og-image.png`,
-        jobTitle: "Senior Flutter Architect & Full-Stack Engineer",
+        jobTitle: "Senior AI Product Engineer & Flutter Architect",
         email: "mailto:hector@hectorwaldmann.site",
         description: t["meta.home.desc"],
         knowsAbout: [
+          "AI product engineering",
+          "Large language models",
+          "LLM evaluation",
+          "Claude API",
+          "Gemini",
+          "Model Context Protocol (MCP)",
+          "Generative engine optimisation",
           "Flutter",
           "Dart",
           "Mobile app architecture",
@@ -55,10 +62,10 @@ export function personGraph(locale: Locale) {
         worksFor: { "@id": `${SITE_URL}/#apps369` },
         hasOccupation: {
           "@type": "Occupation",
-          name: "Senior Flutter Architect & Full-Stack Engineer",
+          name: "Senior AI Product Engineer & Flutter Architect",
           occupationalCategory: "15-1252.00",
           skills:
-            "Flutter, Dart, mobile app architecture, Laravel, PostgreSQL, React, TypeScript, Node.js, cloud infrastructure, AI integration",
+            "LLM features in production (Claude, Gemini), AI product engineering, Flutter, Dart, mobile app architecture, Laravel, PostgreSQL, React, TypeScript, Node.js, cloud infrastructure, AI integration",
         },
         makesOffer: offers(locale),
         sameAs: [

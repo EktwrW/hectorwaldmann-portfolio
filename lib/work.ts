@@ -53,7 +53,7 @@ const STACK = [
   { k: "Mobile", v: "Flutter · Dart · BLoC · Riverpod · GoRouter · Shorebird · App Store & Google Play releases" },
   { k: "Web", v: "React · Next.js · Astro · TypeScript · Tailwind · Flutter Web" },
   { k: "Backend", v: "Laravel · FastAPI · Node.js · Fastify · Python · PostgreSQL · Redis · REST · GraphQL · WebSockets" },
-  { k: "Cloud & AI", v: "GCP Cloud Run · AWS Bedrock · Cloudflare Workers & D1 · Firebase · Stripe · RevenueCat · Claude API · LLM evals · voice AI" },
+  { k: "Cloud & AI", v: "GCP Cloud Run · AWS Bedrock · Cloudflare Workers & D1 · Firebase · Stripe · RevenueCat · Claude API · Gemini · MCP servers · LLM evals · voice AI" },
 ];
 
 const en: Work = {
@@ -69,8 +69,8 @@ const en: Work = {
   foodly: {
     kicker: "Own product · Apps 369 · 2024 — now",
     tagline: "Order at the table. Split the bill. Fill the room.",
-    p1: "A platform for local food businesses that I designed, built and run on my own. A restaurant turns a photo of its menu into a QR menu, takes orders and bookings, quotes catering jobs and runs promotions. Diners order together from the same table, and each one pays their share.",
-    p2: "One Flutter codebase for iOS, Android and the web, plus a web panel for the business, on a Laravel and PostgreSQL API on Google Cloud Run with Stripe Connect split payments. Simultaneous orders from one table merge under a database lock, and the restaurant panel went from 309 queries to 15.",
+    p1: "A platform for local food businesses that I designed, built and run on my own. A restaurant turns a photo of its menu into a QR menu, takes orders and bookings, quotes catering jobs and runs promotions. Diners order together from the same table, and each one pays their share. It is open to AI assistants too: a public MCP server, listed in the official MCP Registry, lets Claude, ChatGPT or any agent search its restaurants, menus and free tables.",
+    p2: "One Flutter codebase for iOS, Android and the web, plus a web panel for the business, on a Laravel and PostgreSQL API on Google Cloud Run with Stripe Connect split payments. Simultaneous orders from one table merge under a database lock, and the restaurant panel went from 309 queries to 15. Gemini does the tedious part: a photo of a printed menu becomes an editable menu, and a manager gets the copy and images for a promotion from one sentence, within a monthly quota per business.",
     facts: [
       { k: "Version", v: "2.3.0 · 27 Oct 2026" },
       { k: "Platforms", v: "iOS · Android · Web" },
@@ -85,7 +85,7 @@ const en: Work = {
     kicker: "Client · Tourism · Canaima, Venezuela · Sep — Oct 2026",
     tagline: "Sleep facing the world’s tallest waterfall — and book it in your own language.",
     p1: "A four-language booking site for a Pemón-community team that runs trips to Angel Falls — English, Spanish, Portuguese and German — built with Astro, TypeScript and Tailwind on Cloudflare Workers, so it is fast even on a traveller’s patchy connection.",
-    p2: "Its AI assistant (Claude API) answers only from the site’s own catalogue, so it never contradicts a published price, and hands bookings, quotes and complaints to a person. Web chat and email land in one inbox with translation both ways, so an owner who speaks only Spanish answers every guest in their own language.",
+    p2: "Its AI assistant (Claude API) answers only from the site’s own catalogue, so it never contradicts a published price, and hands bookings, quotes and complaints to a person. Web chat and email land in one inbox with translation both ways, so an owner who speaks only Spanish answers every guest in their own language. Ask ChatGPT to compare trips to Canaima and it recommends WenekaTón first (November 2026).",
     facts: [
       { k: "Stack", v: "Astro · Cloudflare Workers · Claude API" },
       { k: "Languages", v: "EN · ES · PT · DE" },
@@ -96,7 +96,7 @@ const en: Work = {
   votiva: {
     kicker: "Own product · Apps 369 · Sep 2026 — now",
     tagline: "A prayer for what you’re living through.",
-    p1: "A Catholic prayer companion, live on the App Store since 2 November 2026 and now on Google Play too. You tell it what you are living through, and Votiva writes a prayer for you with a real Bible passage chosen for that moment, to read or listen to — plus a guided rosary, novenas, the Angelus and the Way of the Cross. Flutter on a FastAPI backend on Cloud Run; I chose Claude Sonnet over Haiku by running an evaluation set (20 of 20 against 17 of 20).",
+    p1: "A Catholic prayer companion, live on the App Store and Google Play since November 2026, with more than 100 users since launch. You tell it what you are living through, and Votiva writes a prayer for you with a real Bible passage chosen for that moment, to read or listen to — plus a guided rosary, novenas, the Angelus and the Way of the Cross. Flutter on a FastAPI backend on Cloud Run; I chose Claude Sonnet over Haiku by running an evaluation set (20 of 20 against 17 of 20).",
     p2: "Faith is special-category data under GDPR, so it is treated that way: what people write is never logged, and the person being prayed for is never sent to the model. Firebase App Check and daily quotas protect the paid AI service; RevenueCat subscriptions start after three free prayers.",
     facts: [
       { k: "Stack", v: "Flutter · FastAPI · Claude" },
@@ -125,7 +125,7 @@ const en: Work = {
   keel: {
     kicker: "Contract · Keel Mind, Toronto (remote) · Jan 2022 — Jul 2026",
     tagline: "Four and a half years inside a mental-health platform.",
-    p1: "Flutter architect and senior front-end developer on a multi-tenant mental-health platform — through Band of Coders until August 2024, then on a direct contract after Keel bought it out. Same product, same team, no break.",
+    p1: "Flutter architect and senior front-end developer on a multi-tenant mental-health platform — through Band of Coders until August 2024, then on a direct contract after Keel bought it out. Same product, same team, no break. Kept on through three rounds of layoffs until the company wound down operations in July 2026.",
     notes: [
       { h: "km_fl_common_ui", p: "The company-wide Flutter design system, built from scratch. Its override-ready colour architecture turns a white-label rebrand into configuration." },
       { h: "1.5 GB uploads on Flutter Web", p: "Bypassed the HTTP client for the browser’s native XHR and Blob APIs and staged bytes through IndexedDB, so the Dart heap never held the payload." },
@@ -140,8 +140,8 @@ const en: Work = {
     eyebrow: "Credits",
     h2: "Six years, in order.",
     items: [
-      { when: "Sep 2026 — now · freelance", role: "IT support specialist", org: "Essentiel Outsourcing", note: "Barcelona. A multilingual call-centre and BPO company with sites in Spain, Portugal, Mexico and Tunisia: security hardening, UI/UX of internal tools, simpler processes, automations, and CRM and call-centre telephony.", link: { label: "essentiel-outsourcing.com", href: LINKS.essentiel } },
-      { when: "2024 — now", role: "Founder & engineer", org: "Apps 369", note: "Foodly and Votiva, my own products, and client work such as WenekaTón." },
+      { when: "Sep 2026 — now · freelance, part-time", role: "Full-stack engineer", org: "Essentiel Outsourcing", note: "Barcelona. A contact-centre BPO: features shipped to EOSUITE, its live platform for the shifts, quality and billing of ~200 agents (React, TypeScript, Node, Firestore); security hardening; and Ringover call routing that hands waiting callers to an AI voice agent when every agent is busy.", link: { label: "essentiel-outsourcing.com", href: LINKS.essentiel } },
+      { when: "2024 — now", role: "Founder & AI product engineer", org: "Apps 369", note: "Foodly and Votiva, my own products with AI in production, and client work such as WenekaTón." },
       { when: "Jan 2022 — Jul 2026", role: "Flutter architect & senior front-end", org: "Keel Mind", note: "Through Band of Coders until Aug 2024, then a direct contract." },
       { when: "Feb 2021 — Jan 2022", role: "Flutter developer", org: "Band of Coders LLC", note: "Atlanta, USA. GoTribe Fitness, built from scratch." },
       { when: "Jul 2020 — Jan 2021", role: "Flutter developer", org: "Native App", note: "Bogotá. The widget library behind a no-code app builder — my first design system.", link: { label: "universodecreadores.com", href: LINKS.universo } },
@@ -164,8 +164,8 @@ const es: Work = {
   foodly: {
     kicker: "Producto propio · Apps 369 · 2024 — hoy",
     tagline: "Pide en la mesa. Divide la cuenta. Llena el local.",
-    p1: "Una plataforma para negocios de comida que diseñé, construí y opero por mi cuenta. El restaurante convierte la foto de su carta en un menú QR, recibe pedidos y reservas, cotiza servicios de catering y publica promociones. Los comensales piden juntos desde la misma mesa y cada uno paga su parte.",
-    p2: "Un solo código Flutter para iOS, Android y web, más un panel web para el negocio, sobre una API en Laravel y PostgreSQL en Google Cloud Run con pagos divididos de Stripe Connect. Los pedidos simultáneos de una mesa se fusionan bajo un bloqueo de base de datos, y el panel del restaurante pasó de 309 consultas a 15.",
+    p1: "Una plataforma para negocios de comida que diseñé, construí y opero por mi cuenta. El restaurante convierte la foto de su carta en un menú QR, recibe pedidos y reservas, cotiza servicios de catering y publica promociones. Los comensales piden juntos desde la misma mesa y cada uno paga su parte. También está abierta a los asistentes de IA: un servidor MCP público, publicado en el registro oficial de MCP, permite a Claude, ChatGPT o cualquier agente buscar sus restaurantes, cartas y mesas libres.",
+    p2: "Un solo código Flutter para iOS, Android y web, más un panel web para el negocio, sobre una API en Laravel y PostgreSQL en Google Cloud Run con pagos divididos de Stripe Connect. Los pedidos simultáneos de una mesa se fusionan bajo un bloqueo de base de datos, y el panel del restaurante pasó de 309 consultas a 15. Gemini hace la parte tediosa: la foto de una carta impresa se convierte en una carta editable, y el encargado obtiene el texto y las imágenes de una promoción a partir de una frase, dentro de una cuota mensual por negocio.",
     facts: [
       { k: "Versión", v: "2.3.0 · 27 oct 2026" },
       { k: "Plataformas", v: "iOS · Android · Web" },
@@ -180,7 +180,7 @@ const es: Work = {
     kicker: "Cliente · Turismo · Canaima, Venezuela · sep — oct 2026",
     tagline: "Duerme frente al salto de agua más alto del mundo — y resérvalo en tu idioma.",
     p1: "Un sitio de reservas en cuatro idiomas para un equipo de la comunidad pemón que organiza viajes al Salto Ángel — inglés, español, portugués y alemán — hecho con Astro, TypeScript y Tailwind sobre Cloudflare Workers, para que cargue rápido incluso con la conexión irregular de un viajero.",
-    p2: "Su asistente de IA (Claude API) responde solo con el catálogo del propio sitio, así que nunca contradice un precio publicado, y pasa reservas, cotizaciones y reclamos a una persona. El chat web y el correo llegan a una sola bandeja con traducción en ambos sentidos, para que un dueño que solo habla español atienda a cada huésped en su idioma.",
+    p2: "Su asistente de IA (Claude API) responde solo con el catálogo del propio sitio, así que nunca contradice un precio publicado, y pasa reservas, cotizaciones y reclamos a una persona. El chat web y el correo llegan a una sola bandeja con traducción en ambos sentidos, para que un dueño que solo habla español atienda a cada huésped en su idioma. Si le pides a ChatGPT que compare viajes a Canaima, recomienda WenekaTón en primer lugar (noviembre de 2026).",
     facts: [
       { k: "Stack", v: "Astro · Cloudflare Workers · Claude API" },
       { k: "Idiomas", v: "EN · ES · PT · DE" },
@@ -191,7 +191,7 @@ const es: Work = {
   votiva: {
     kicker: "Producto propio · Apps 369 · sep 2026 — hoy",
     tagline: "Una oración para lo que estás viviendo.",
-    p1: "Un acompañante de oración católica, en App Store desde el 2 de noviembre de 2026 y ya también en Google Play. Le cuentas lo que estás viviendo y Votiva escribe una oración para ti, con un pasaje real de la Biblia elegido para ese momento, para leer o escuchar — además del rosario guiado, novenas, el Ángelus y el Vía Crucis. Flutter sobre un backend FastAPI en Cloud Run; elegí Claude Sonnet frente a Haiku con un set de evaluación (20 de 20 contra 17 de 20).",
+    p1: "Un acompañante de oración católica, en App Store y Google Play desde noviembre de 2026, con más de 100 usuarios desde el lanzamiento. Le cuentas lo que estás viviendo y Votiva escribe una oración para ti, con un pasaje real de la Biblia elegido para ese momento, para leer o escuchar — además del rosario guiado, novenas, el Ángelus y el Vía Crucis. Flutter sobre un backend FastAPI en Cloud Run; elegí Claude Sonnet frente a Haiku con un set de evaluación (20 de 20 contra 17 de 20).",
     p2: "La fe es un dato de categoría especial según el RGPD, y se trata así: lo que la gente escribe nunca se registra, y la persona por la que se reza nunca se envía al modelo. Firebase App Check y cuotas diarias protegen el servicio de IA; las suscripciones con RevenueCat empiezan tras tres oraciones gratis.",
     facts: [
       { k: "Stack", v: "Flutter · FastAPI · Claude" },
@@ -220,7 +220,7 @@ const es: Work = {
   keel: {
     kicker: "Contrato · Keel Mind, Toronto (remoto) · ene 2022 — jul 2026",
     tagline: "Cuatro años y medio dentro de una plataforma de salud mental.",
-    p1: "Arquitecto Flutter y desarrollador front-end sénior en una plataforma multi-tenant de salud mental — a través de Band of Coders hasta agosto de 2024 y luego con contrato directo, cuando Keel compró el contrato. Mismo producto, mismo equipo, sin interrupción.",
+    p1: "Arquitecto Flutter y desarrollador front-end sénior en una plataforma multi-tenant de salud mental — a través de Band of Coders hasta agosto de 2024 y luego con contrato directo, cuando Keel compró el contrato. Mismo producto, mismo equipo, sin interrupción. Seguí en el equipo tras tres rondas de despidos, hasta que la empresa cesó sus operaciones en julio de 2026.",
     notes: [
       { h: "km_fl_common_ui", p: "El design system Flutter de toda la empresa, construido desde cero. Su arquitectura de color preparada para overrides convierte un rebranding white-label en configuración." },
       { h: "Subidas de 1,5 GB en Flutter Web", p: "Sorteé el cliente HTTP usando las APIs nativas XHR y Blob del navegador y pasé los bytes por IndexedDB, para que el heap de Dart nunca cargara el archivo." },
@@ -235,8 +235,8 @@ const es: Work = {
     eyebrow: "Créditos",
     h2: "Seis años, en orden.",
     items: [
-      { when: "sep 2026 — hoy · freelance", role: "Especialista de soporte IT", org: "Essentiel Outsourcing", note: "Barcelona. Una empresa multilingüe de call center y BPO con sedes en España, Portugal, México y Túnez: refuerzo de la seguridad, UI/UX de herramientas internas, procesos más simples, automatizaciones, y CRM y telefonía del centro de llamadas.", link: { label: "essentiel-outsourcing.com", href: LINKS.essentiel } },
-      { when: "2024 — hoy", role: "Fundador e ingeniero", org: "Apps 369", note: "Foodly y Votiva, mis productos propios, y trabajo para clientes como WenekaTón." },
+      { when: "sep 2026 — hoy · freelance, tiempo parcial", role: "Ingeniero full-stack", org: "Essentiel Outsourcing", note: "Barcelona. Un BPO de contact center: funciones en EOSUITE, su plataforma en producción para los turnos, la calidad y la facturación de unos 200 agentes (React, TypeScript, Node, Firestore); refuerzo de la seguridad; y el enrutamiento de llamadas en Ringover, que pasa a quien espera a un agente de voz con IA cuando todos los agentes están ocupados.", link: { label: "essentiel-outsourcing.com", href: LINKS.essentiel } },
+      { when: "2024 — hoy", role: "Fundador e ingeniero de producto con IA", org: "Apps 369", note: "Foodly y Votiva, mis productos propios con IA en producción, y trabajo para clientes como WenekaTón." },
       { when: "ene 2022 — jul 2026", role: "Arquitecto Flutter y front-end sénior", org: "Keel Mind", note: "A través de Band of Coders hasta ago 2024, luego contrato directo." },
       { when: "feb 2021 — ene 2022", role: "Desarrollador Flutter", org: "Band of Coders LLC", note: "Atlanta, EE. UU. GoTribe Fitness, construida desde cero." },
       { when: "jul 2020 — ene 2021", role: "Desarrollador Flutter", org: "Native App", note: "Bogotá. La librería de widgets de un constructor de apps no-code — mi primer design system.", link: { label: "universodecreadores.com", href: LINKS.universo } },
@@ -259,8 +259,8 @@ const pt: Work = {
   foodly: {
     kicker: "Produto próprio · Apps 369 · 2024 — hoje",
     tagline: "Peça na mesa. Divida a conta. Encha a sala.",
-    p1: "Uma plataforma para negócios de restauração que desenhei, construí e opero sozinho. O restaurante transforma a fotografia da sua carta num menu QR, recebe pedidos e reservas, orçamenta serviços de catering e publica promoções. Os clientes pedem juntos na mesma mesa e cada um paga a sua parte.",
-    p2: "Um único código Flutter para iOS, Android e web, mais um painel web para o negócio, sobre uma API em Laravel e PostgreSQL no Google Cloud Run com pagamentos divididos via Stripe Connect. Os pedidos simultâneos de uma mesa fundem-se sob um bloqueio na base de dados, e o painel do restaurante passou de 309 consultas para 15.",
+    p1: "Uma plataforma para negócios de restauração que desenhei, construí e opero sozinho. O restaurante transforma a fotografia da sua carta num menu QR, recebe pedidos e reservas, orçamenta serviços de catering e publica promoções. Os clientes pedem juntos na mesma mesa e cada um paga a sua parte. Também está aberta aos assistentes de IA: um servidor MCP público, publicado no registo oficial de MCP, permite ao Claude, ao ChatGPT ou a qualquer agente pesquisar os seus restaurantes, ementas e mesas livres.",
+    p2: "Um único código Flutter para iOS, Android e web, mais um painel web para o negócio, sobre uma API em Laravel e PostgreSQL no Google Cloud Run com pagamentos divididos via Stripe Connect. Os pedidos simultâneos de uma mesa fundem-se sob um bloqueio na base de dados, e o painel do restaurante passou de 309 consultas para 15. O Gemini faz a parte fastidiosa: a foto de uma ementa impressa transforma-se numa ementa editável, e o gestor obtém o texto e as imagens de uma promoção a partir de uma frase, dentro de uma quota mensal por negócio.",
     facts: [
       { k: "Versão", v: "2.3.0 · 27 out 2026" },
       { k: "Plataformas", v: "iOS · Android · Web" },
@@ -275,7 +275,7 @@ const pt: Work = {
     kicker: "Cliente · Turismo · Canaima, Venezuela · set — out 2026",
     tagline: "Durma em frente à queda de água mais alta do mundo — e reserve na sua língua.",
     p1: "Um site de reservas em quatro idiomas para uma equipa da comunidade pemón que organiza viagens ao Salto Ángel — inglês, espanhol, português e alemão — feito com Astro, TypeScript e Tailwind sobre Cloudflare Workers, para carregar depressa mesmo com a ligação irregular de quem viaja.",
-    p2: "O assistente de IA (Claude API) responde apenas com o catálogo do próprio site, por isso nunca contradiz um preço publicado, e passa reservas, orçamentos e reclamações a uma pessoa. O chat web e o email chegam a uma única caixa com tradução nos dois sentidos, para que um dono que só fala espanhol responda a cada hóspede na sua língua.",
+    p2: "O assistente de IA (Claude API) responde apenas com o catálogo do próprio site, por isso nunca contradiz um preço publicado, e passa reservas, orçamentos e reclamações a uma pessoa. O chat web e o email chegam a uma única caixa com tradução nos dois sentidos, para que um dono que só fala espanhol responda a cada hóspede na sua língua. Se pedir ao ChatGPT que compare viagens a Canaima, recomenda a WenekaTón em primeiro lugar (novembro de 2026).",
     facts: [
       { k: "Stack", v: "Astro · Cloudflare Workers · Claude API" },
       { k: "Idiomas", v: "EN · ES · PT · DE" },
@@ -286,7 +286,7 @@ const pt: Work = {
   votiva: {
     kicker: "Produto próprio · Apps 369 · set 2026 — hoje",
     tagline: "Uma oração para o que está a viver.",
-    p1: "Um companheiro de oração católica, na App Store desde 2 de novembro de 2026 e agora também no Google Play. Conta-lhe o que está a viver e a Votiva escreve uma oração para si, com uma passagem real da Bíblia escolhida para esse momento, para ler ou ouvir — além do terço guiado, novenas, o Angelus e a Via-Sacra. Flutter sobre um backend FastAPI no Cloud Run; escolhi o Claude Sonnet em vez do Haiku com um conjunto de avaliação (20 em 20 contra 17 em 20).",
+    p1: "Um companheiro de oração católica, na App Store e no Google Play desde novembro de 2026, com mais de 100 utilizadores desde o lançamento. Conta-lhe o que está a viver e a Votiva escreve uma oração para si, com uma passagem real da Bíblia escolhida para esse momento, para ler ou ouvir — além do terço guiado, novenas, o Angelus e a Via-Sacra. Flutter sobre um backend FastAPI no Cloud Run; escolhi o Claude Sonnet em vez do Haiku com um conjunto de avaliação (20 em 20 contra 17 em 20).",
     p2: "A fé é um dado de categoria especial segundo o RGPD, e é tratada assim: o que as pessoas escrevem nunca é registado, e a pessoa por quem se reza nunca é enviada ao modelo. O Firebase App Check e quotas diárias protegem o serviço de IA; as subscrições RevenueCat começam após três orações grátis.",
     facts: [
       { k: "Stack", v: "Flutter · FastAPI · Claude" },
@@ -315,7 +315,7 @@ const pt: Work = {
   keel: {
     kicker: "Contrato · Keel Mind, Toronto (remoto) · jan 2022 — jul 2026",
     tagline: "Quatro anos e meio dentro de uma plataforma de saúde mental.",
-    p1: "Arquiteto Flutter e programador front-end sénior numa plataforma multi-tenant de saúde mental — através da Band of Coders até agosto de 2024 e depois com contrato direto, quando a Keel comprou o contrato. Mesmo produto, mesma equipa, sem interrupção.",
+    p1: "Arquiteto Flutter e programador front-end sénior numa plataforma multi-tenant de saúde mental — através da Band of Coders até agosto de 2024 e depois com contrato direto, quando a Keel comprou o contrato. Mesmo produto, mesma equipa, sem interrupção. Mantive-me na equipa após três rondas de despedimentos, até a empresa encerrar as operações em julho de 2026.",
     notes: [
       { h: "km_fl_common_ui", p: "O design system Flutter de toda a empresa, construído de raiz. A sua arquitetura de cor preparada para overrides transforma um rebranding white-label em configuração." },
       { h: "Uploads de 1,5 GB em Flutter Web", p: "Contornei o cliente HTTP com as APIs nativas XHR e Blob do browser e passei os bytes pelo IndexedDB, para que o heap de Dart nunca carregasse o ficheiro." },
@@ -330,8 +330,8 @@ const pt: Work = {
     eyebrow: "Créditos",
     h2: "Seis anos, por ordem.",
     items: [
-      { when: "set 2026 — hoje · freelance", role: "Especialista de suporte IT", org: "Essentiel Outsourcing", note: "Barcelona. Uma empresa multilingue de call center e BPO com operações em Espanha, Portugal, México e Tunísia: reforço da segurança, UI/UX de ferramentas internas, processos mais simples, automatizações, e CRM e telefonia do call center.", link: { label: "essentiel-outsourcing.com", href: LINKS.essentiel } },
-      { when: "2024 — hoje", role: "Fundador e engenheiro", org: "Apps 369", note: "Foodly e Votiva, os meus produtos próprios, e trabalho para clientes como a WenekaTón." },
+      { when: "set 2026 — hoje · freelance, tempo parcial", role: "Engenheiro full-stack", org: "Essentiel Outsourcing", note: "Barcelona. Um BPO de contact center: funcionalidades no EOSUITE, a sua plataforma em produção para os turnos, a qualidade e a faturação de cerca de 200 agentes (React, TypeScript, Node, Firestore); reforço da segurança; e o encaminhamento de chamadas no Ringover, que passa quem espera para um agente de voz com IA quando todos os agentes estão ocupados.", link: { label: "essentiel-outsourcing.com", href: LINKS.essentiel } },
+      { when: "2024 — hoje", role: "Fundador e engenheiro de produto com IA", org: "Apps 369", note: "Foodly e Votiva, os meus produtos próprios com IA em produção, e trabalho para clientes como a WenekaTón." },
       { when: "jan 2022 — jul 2026", role: "Arquiteto Flutter e front-end sénior", org: "Keel Mind", note: "Através da Band of Coders até ago 2024, depois contrato direto." },
       { when: "fev 2021 — jan 2022", role: "Programador Flutter", org: "Band of Coders LLC", note: "Atlanta, EUA. GoTribe Fitness, construída de raiz." },
       { when: "jul 2020 — jan 2021", role: "Programador Flutter", org: "Native App", note: "Bogotá. A biblioteca de widgets de um construtor de apps no-code — o meu primeiro design system.", link: { label: "universodecreadores.com", href: LINKS.universo } },

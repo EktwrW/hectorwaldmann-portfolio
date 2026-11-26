@@ -8,7 +8,7 @@ import ChapterRail from "./home/ChapterRail";
 
 const SLIDES = [1, 2, 3, 4, 5, 6, 7, 8];
 const GOTRIBE = [1, 2, 3, 4].map((n) => `/work/gotribe-0${n}.webp`);
-const QA = [1, 2, 3, 4, 5, 6] as const;
+const QA = [1, 2, 3, 4, 5, 6, 7] as const;
 // Store screenshots from getvotiva.com/press, one set per site language.
 const VOTIVA_SCREENS = ["01-home", "02-prayer", "03-compose-filled", "04-rosary-hail-mary", "05-pray-along", "06-verses", "07-widget", "08-via-crucis"];
 const votivaScreens = (locale: Locale) => VOTIVA_SCREENS.map((name) => `/work/votiva/${locale}/${name}.webp`);
@@ -476,7 +476,7 @@ export default function HomeSections({ t, locale }: { t: Dict; locale: Locale })
           {/* Ordered by the client journey, not by key number: build → take
               over → maintain → review → secure → extend with AI. */}
           <div className="rows">
-            {(["sv.0", "sv.1", "sv.2", "sv.5", "sv.3", "sv.6", "sv.4"] as const).map((k, i) => (
+            {(["sv.4", "sv.7", "sv.1", "sv.2", "sv.0", "sv.5", "sv.3", "sv.6"] as const).map((k, i) => (
               <a className="row" href={svc} key={k}>
                 <span className="idx">{String(i + 1).padStart(2, "0")}</span>
                 <div>
